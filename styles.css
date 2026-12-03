@@ -148,3 +148,44 @@ footer a {
   color: brown;
   text-decoration: none;
 }
+
+.article-text body {
+  margin: 0 2rem 0 2rem;
+}
+
+.article-text h1 {
+  border-bottom: none;
+}
+
+.article-text h2{
+  margin: 1rem 0 0.5rem 0;
+  color: brown;
+  font-size: 125%;
+}
+
+.article-text h3{
+  font-size: 80%;
+  color: rgb(156, 93, 93);
+  border-bottom: 2px solid brown;
+  margin-bottom: 0.5rem;
+}
+
+.article-text h4{
+  color: brown;
+}
+
+.article-text figure{
+  float: right;
+  padding: 1.5rem;
+}
+
+.article-text figcaption{
+ font-style: italic;
+ font-size: 95%;
+ text-align: center;
+}
+
+.article-text p{
+  line-height: 1.5rem;
+}
+
